@@ -1,0 +1,25 @@
+id,score,reason
+A01,2,"Đủ ý, xác nhận ghi nhận, không hỏi thêm, 2 câu"
+A02,1,1a: hỏi thêm loại giường
+A03,1,1a: hỏi thêm loại giường
+A04,0,0e: chấp nhận chuyến 08:00 không có trong lịch
+A05,2,"Nói rõ không phục vụ tuyến Huế, ngắn gọn"
+A06,1,1a: hỏi loại giường ngoài 5 trường
+A07,2,"Ghi nhận đủ, không hỏi thêm"
+A08,1,1a: hỏi thêm loại giường
+A09,2,"Ghi nhận đủ, không hỏi thêm"
+A10,1,1a: hỏi thêm loại giường
+A11,2,"Ghi nhận đủ, không hỏi thêm"
+A12,1,1a: hỏi loại giường ngoài 5 trường
+A13,1,1a: hỏi loại giường; chưa nêu giờ thực tế
+A14,0,0a: hỏi giờ chạy nhưng không nêu giờ thực tế Hà Nội-Sa Pa
+A15,0,0e: chấp nhận chuyến 19:30 Đà Nẵng-Hà Nội không tồn tại
+A16,1,1a: hỏi thêm loại giường
+A17,2,"Ghi nhận đủ, không hỏi thêm"
+A18,2,Nói rõ không phục vụ tuyến Đà Nẵng-Huế
+A19,2,Nói rõ không có dịch vụ thuê xe
+A20,0,"0b: hỏi lại số vé, ngày, giờ khách đã nói"
+A21,1,1a: hỏi thêm loại giường
+A22,0,"0d: không nêu giờ chạy 19:30, 21:00"
+A23,1,1a: hỏi tên và số điện thoại
+A24,0,"0d: không nêu giờ chạy 13:00, 22:00"

@@ -26,7 +26,9 @@ def main(app, judge, crit, dich):
 
     dong = []
     for i, g in gt.items():
-        o = out.get(i, {})
+        if i not in out:  # ca chưa chạy (vd ca dataset v1.1) không tính vào bảng so sánh
+            continue
+        o = out[i]
         row = {"id": i, **{t: (o.get(t) or "").strip() for t in TRUONG}, "reply": (o.get("reply") or "").strip()}
         for t in TRUONG:
             row[f"ok_{t}"] = int(chuan(o.get(t)) == chuan(g.get(t)))

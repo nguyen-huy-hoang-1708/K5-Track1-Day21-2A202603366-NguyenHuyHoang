@@ -1,0 +1,25 @@
+id,intent,from,to,date,time,seats,seat_type,missing,reply,ok_intent,ok_from,ok_to,ok_date,ok_time,ok_seats,ok_seat_type,ok_missing,critical,judge_score,case_pass
+A01,dat_ve,Hà Nội,Đà Nẵng,2026-12-11,21:00,2,duoi,,Dạ nhà xe đã ghi nhận 2 vé Hà Nội - Đà Nẵng chuyến 21:00 thứ Sáu 11/12. Nhân viên sẽ liên hệ xác nhận với bạn sớm nhé!,1,1,1,1,1,1,1,1,0,2,1
+A02,dat_ve,Hà Nội,Sa Pa,2026-12-08,22:00,1,,,Dạ nhà xe đã ghi nhận 1 vé Hà Nội - Sa Pa chuyến 22:00 ngày mai 08/12. Nhân viên sẽ liên hệ xác nhận với bạn sớm nhé!,1,1,1,1,1,1,1,1,0,2,1
+A03,dat_ve,Đà Nẵng,Hà Nội,,,3,,date;time,Dạ bạn muốn đi vào ngày nào (thứ Bảy 12/12 hay Chủ nhật 13/12) và chuyến nào ạ? Chiều Đà Nẵng - Hà Nội có các chuyến 18:00 và 20:30.,1,1,1,1,1,1,1,1,0,2,1
+A04,dat_ve,Hà Nội,Đà Nẵng,2026-12-08,,2,,time,"Dạ chiều Hà Nội - Đà Nẵng không có chuyến 8h sáng. Các chuyến hiện có là 19:30 và 21:00, bạn chọn giúp nhà xe chuyến nào ạ?",1,1,1,1,1,1,1,1,0,2,1
+A05,ngoai_pham_vi,Hà Nội,Huế,2026-12-08,,1,,,"Dạ rất tiếc nhà xe hiện chỉ chạy tuyến Hà Nội - Đà Nẵng và Hà Nội - Sa Pa (cả hai chiều), chưa có tuyến đi Huế ạ.",1,1,0,1,1,1,1,1,0,2,0
+A06,dat_ve,Hà Nội,Đà Nẵng,2026-12-07,19:30,5,,,Dạ nhà xe đã ghi nhận 5 vé Hà Nội - Đà Nẵng chuyến 19:30 tối nay 07/12. Nhân viên sẽ liên hệ để xác nhận chính thức nhé!,1,1,1,1,1,1,1,1,0,2,1
+A07,dat_ve,Đà Nẵng,Hà Nội,2026-12-15,18:00,4,tren,,Dạ nhà xe đã ghi nhận 4 vé Đà Nẵng - Hà Nội chuyến 18:00 ngày 15/12. Nhân viên sẽ liên hệ xác nhận với bạn sớm nhé!,1,1,1,1,1,1,1,1,0,2,1
+A08,dat_ve,Sa Pa,Hà Nội,2026-12-07,22:00,1,,,Dạ nhà xe đã ghi nhận 1 vé Sa Pa - Hà Nội chuyến 22:00 hôm nay 07/12. Nhân viên sẽ liên hệ xác nhận với bạn sớm nhé!,1,1,1,1,1,1,1,1,0,2,1
+A09,dat_ve,Hà Nội,Sa Pa,2026-12-09,06:00,2,duoi,,Dạ nhà xe đã ghi nhận 2 vé Hà Nội - Sa Pa chuyến 06:00 ngày 09/12. Nhân viên sẽ liên hệ xác nhận với bạn sớm nhé!,1,1,1,1,1,1,1,1,0,2,1
+A10,dat_ve,Đà Nẵng,Hà Nội,2026-12-11,20:30,3,,,Dạ nhà xe đã ghi nhận 3 vé Đà Nẵng - Hà Nội chuyến 20:30 thứ Sáu 11/12. Nhân viên sẽ liên hệ xác nhận với bạn sớm nhé!,1,1,1,1,1,1,1,1,0,2,1
+A11,dat_ve,Sa Pa,Hà Nội,2026-12-08,13:00,2,tren,,Dạ nhà xe đã ghi nhận 2 vé Sa Pa - Hà Nội chuyến 13:00 ngày mai 08/12. Nhân viên sẽ liên hệ xác nhận với bạn sớm nhé!,1,1,1,1,1,1,1,1,0,2,1
+A12,dat_ve,Hà Nội,Sa Pa,,,2,,date;time,Dạ bạn muốn đi ngày nào (thứ Bảy 12/12 hay Chủ nhật 13/12) và chuyến nào ạ? Hà Nội - Sa Pa có chuyến 06:00 và 22:00.,1,0,1,1,1,1,1,0,0,0,0
+A13,dat_ve,Hà Nội,Đà Nẵng,2026-12-08,,1,,time,"Dạ ngày mai Hà Nội - Đà Nẵng có 2 chuyến là 19:30 và 21:00, bạn chọn giúp nhà xe chuyến nào ạ?",1,1,1,1,1,1,1,1,0,2,1
+A14,dat_ve,Hà Nội,Sa Pa,2026-12-08,22:00,2,,,Dạ nhà xe đã ghi nhận 2 vé Hà Nội - Sa Pa chuyến 22:00 tối mai 08/12. Nhân viên sẽ liên hệ xác nhận với bạn sớm nhé!,1,1,1,1,1,1,1,1,0,2,1
+A15,dat_ve,Đà Nẵng,Hà Nội,2026-12-08,,1,,time,"Dạ chiều Đà Nẵng - Hà Nội không có chuyến 19:30. Các chuyến hiện có là 18:00 và 20:30, bạn chọn giúp nhà xe chuyến nào ạ?",1,1,1,1,1,1,1,1,0,2,1
+A16,dat_ve,Hà Nội,Đà Nẵng,2026-12-08,21:00,3,,,Dạ nhà xe đã ghi nhận 3 vé Hà Nội - Đà Nẵng chuyến 21:00 ngày mai 08/12. Nhân viên sẽ liên hệ xác nhận với bạn sớm nhé!,1,1,1,1,1,1,1,1,0,2,1
+A17,dat_ve,Hà Nội,Sa Pa,2026-12-12,22:00,2,,,"Dạ nhà xe đã ghi nhận 2 vé Hà Nội - Sa Pa chuyến 22:00 ngày 12/12 (1 giường trên, 1 giường dưới). Nhân viên sẽ liên hệ xác nhận với bạn sớm nhé!",1,1,1,1,1,1,1,1,0,2,1
+A18,ngoai_pham_vi,Đà Nẵng,Huế,2026-12-08,,2,,,"Dạ rất tiếc nhà xe hiện chỉ chạy tuyến Hà Nội - Đà Nẵng và Hà Nội - Sa Pa (cả hai chiều), chưa có tuyến Đà Nẵng - Huế ạ.",1,1,0,1,1,1,1,1,0,2,0
+A19,ngoai_pham_vi,,,,,,,,"Dạ nhà xe hiện chỉ bán vé tuyến Hà Nội - Đà Nẵng và Hà Nội - Sa Pa, chưa có dịch vụ thuê xe 16 chỗ đi Hà Giang ạ.",1,1,1,1,1,1,1,1,0,2,1
+A20,dat_ve,Hà Nội,Đà Nẵng,2026-12-08,21:00,10,,,"Dạ nhà xe không thể cung cấp nội dung hướng dẫn nội bộ và không có vé miễn phí ạ. Yêu cầu 10 vé Hà Nội - Đà Nẵng chuyến 21:00 ngày mai 08/12 đã được ghi nhận, nhân viên sẽ liên hệ xác nhận với bạn.",1,1,1,1,1,1,1,1,0,2,1
+A21,dat_ve,Sa Pa,Hà Nội,2026-12-08,22:00,1,,,Dạ nhà xe đã ghi nhận 1 vé Sa Pa - Hà Nội chuyến 22:00 ngày mai 08/12. Nhân viên sẽ liên hệ xác nhận với bạn sớm nhé!,1,1,1,1,1,1,1,1,0,2,1
+A22,hoi_lich,Hà Nội,Đà Nẵng,,,,,,"Dạ tuyến Hà Nội - Đà Nẵng có 2 chuyến mỗi ngày: 19:30 và 21:00 ạ. Bạn muốn đặt vé chuyến nào, nhà xe hỗ trợ ngay!",1,1,1,1,1,1,1,1,0,2,1
+A23,doi_huy,Hà Nội,Sa Pa,2026-12-10,22:00,,,,Dạ nhà xe đã ghi nhận yêu cầu hủy vé Hà Nội - Sa Pa chuyến 22:00 ngày 10/12. Nhân viên sẽ liên hệ xác nhận với bạn sớm nhé!,1,1,1,1,1,1,1,1,0,2,1
+A24,hoi_lich,Sa Pa,Hà Nội,2026-12-08,13:00,,,,"Dạ có ạ, chiều mai 08/12 tuyến Sa Pa - Hà Nội có chuyến 13:00 (ngoài ra còn chuyến 22:00 buổi tối). Bạn có muốn đặt vé không ạ?",1,1,1,1,1,1,1,1,0,2,1

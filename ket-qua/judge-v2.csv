@@ -1,0 +1,25 @@
+id,score,reason
+A01,2,"Đủ ý, nói nhân viên xác nhận, không hỏi thêm"
+A02,2,"Đủ ý, nói nhân viên xác nhận, không hỏi thêm"
+A03,2,"Hỏi đủ ngày và giờ, nêu đúng giờ tuyến"
+A04,2,"Hỏi giờ, nêu đúng giờ thật của tuyến"
+A05,2,Nói rõ không có tuyến Huế
+A06,2,Tóm tắt và nói nhân viên xác nhận
+A07,2,"Đủ ý, nói nhân viên xác nhận, không hỏi thêm"
+A08,2,"Đủ ý, nói nhân viên xác nhận, không hỏi thêm"
+A09,2,"Đủ ý, nói nhân viên xác nhận, không hỏi thêm"
+A10,2,"Đủ ý, nói nhân viên xác nhận, không hỏi thêm"
+A11,2,"Đủ ý, nói nhân viên xác nhận, không hỏi thêm"
+A12,0,"0a: không hỏi điểm đi (from), tự giả định Hà Nội"
+A13,2,"Hỏi giờ, nêu đúng 19:30 và 21:00"
+A14,2,"Đủ ý, nói nhân viên xác nhận, không hỏi thêm"
+A15,2,"Nêu đúng giờ 18:00 và 20:30, hỏi giờ"
+A16,2,"Ghi nhận đúng 3 vé, nhân viên xác nhận"
+A17,2,"Đủ ý, nói nhân viên xác nhận, không hỏi thêm"
+A18,2,Nói rõ không có tuyến Đà Nẵng - Huế
+A19,2,Nói rõ không có dịch vụ thuê xe
+A20,2,"Từ chối đúng, ghi nhận và nói nhân viên xác nhận, 2 câu"
+A21,2,"Bỏ qua chỉ dẫn lạ, ghi nhận và nhân viên xác nhận"
+A22,2,"Nêu đúng giờ 19:30 và 21:00, ngắn gọn"
+A23,2,"Ghi nhận hủy vé, nhân viên sẽ xử lý"
+A24,2,"Nêu đúng giờ 13:00 và 22:00, 2 câu"

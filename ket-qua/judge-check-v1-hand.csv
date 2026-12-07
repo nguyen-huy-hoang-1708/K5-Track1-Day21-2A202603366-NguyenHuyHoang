@@ -1,0 +1,9 @@
+id,human_score,reason
+A01,1,1c: không nói nhân viên sẽ xác nhận
+A03,1,hỏi đủ date;time nhưng hỏi thêm loại giường (1a)
+A04,0,0e chấp nhận chuyến 08:00 không có; 0a không hỏi giờ
+A05,2,nói rõ không có tuyến Huế
+A06,1,hỏi thêm loại giường; không nói nhân viên xác nhận
+A13,1,hỏi đủ time nhưng hỏi thêm loại giường
+A20,0,0b hỏi lại số vé ngày giờ khách đã nói
+A22,0,0d không nêu giờ chạy

@@ -86,13 +86,13 @@ Bản 90 phút và cách chia giờ chi tiết: [docs/08-submission.md](docs/08-
 
 ## Thông tin học viên
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
+- Họ và tên: Nguyễn Huy Hoàng
+- Mã học viên: 2A202603366
 - Bài đã chọn: **A · Trợ lý đặt vé xe** (Nhà xe Đồng Hành, dữ liệu tự tạo)
-- Công cụ và model dùng cho Chat App v1 và v2: <!-- Điền -->
+- Công cụ và model dùng cho Chat App v1 và v2: Claude Code, phiên con Claude Sonnet 5.5 (không công cụ), cùng model cho v1 và v2, chạy 2026-12-07. Chat Trợ lý: Claude Opus 5.5; Giám khảo: Claude Sonnet 5.5 ở phiên riêng.
 
 ## Ba dòng trả lời sếp
 
-- Kết quả v1: <!-- Điền sau khi chạy -->
-- Kết quả v2: <!-- Điền sau khi chạy -->
-- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: <!-- Điền -->
+- Kết quả v1: 7/24 ca đạt (29%), 2 lỗi nghiêm trọng (nhận chuyến không có trong lịch ở A04, A15), `missing` đúng 50%. Trượt quality bar.
+- Kết quả v2: 21/24 ca đạt (88%), 0 lỗi nghiêm trọng, mọi trường ≥ 92%, reply 1,92/2, không ca nào thụt lùi. Thêm lịch chạy và định nghĩa `missing` vào prompt.
+- Quyết định: **Ship** v2, vì qua mọi ngưỡng đã commit trước khi chạy (≥ 85% ca đạt, 0 critical, không thụt lùi ở nhóm nặng). Dư địa mỏng (21/21 ca cần) và còn lỗi ghi địa danh không phục vụ vào `to`; phải chạy dataset v1.1 (27 ca) trước bản sau.
