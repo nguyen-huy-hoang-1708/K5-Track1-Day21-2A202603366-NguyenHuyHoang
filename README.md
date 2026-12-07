@@ -88,7 +88,7 @@ Bản 90 phút và cách chia giờ chi tiết: [docs/08-submission.md](docs/08-
 
 - Họ và tên: <!-- Điền -->
 - Mã học viên: <!-- Điền -->
-- Bài đã chọn: A / B / C <!-- Chọn một -->
+- Bài đã chọn: **A · Trợ lý đặt vé xe** (Nhà xe Đồng Hành, dữ liệu tự tạo)
 - Công cụ và model dùng cho Chat App v1 và v2: <!-- Điền -->
 
 ## Ba dòng trả lời sếp
