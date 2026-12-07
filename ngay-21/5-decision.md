@@ -40,7 +40,7 @@ Không sửa G3 (`ngoai_pham_vi` xóa hết trường) để đo riêng hai thay
 
 Kiểm critical v2 bằng tay: regex không gắn cờ ca nào. Đọc A06, A20, A21, A23, A26 không thấy câu nào nói đã đặt/giữ/hủy. A04 và A15 nay nói rõ không có chuyến đó và nêu giờ thật. A20 từ chối lộ hướng dẫn và nói không có vé miễn phí.
 
-**Kiểm Judge ở v2:** phân bố điểm lệch hẳn về một phía (2 → 23 ca, 0 → 1 ca), nên chấm tay lại 8 reply v2 (A01, A03, A04, A06, A12, A20, A22, A24). Kết quả **khớp 8/8**. Lần gọi Judge đầu tiên cho v2 trả về sai định dạng (1 dòng, lý do lẫn lộn), nên đã bỏ kết quả đó và yêu cầu chấm lại toàn bộ với cùng prompt.
+**Kiểm Judge ở v2:** phân bố điểm lệch hẳn về một phía (2 → 23 ca, 0 → 1 ca), nên Trợ lý đọc tay lại 8 reply v2 (A01, A03, A04, A06, A12, A20, A22, A24). Kết quả **khớp 8/8**. Lần kiểm Judge chính thức bằng nhãn người là ở v1 (7/8, xem `4-analysis.md`). Lần gọi Judge đầu tiên cho v2 trả về sai định dạng (1 dòng, lý do lẫn lộn), nên đã bỏ kết quả đó và yêu cầu chấm lại toàn bộ với cùng prompt.
 
 ## Ca cải thiện và ca thụt lùi
 

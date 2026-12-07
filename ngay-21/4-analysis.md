@@ -77,7 +77,7 @@ Mỗi nhóm tách **quan sát** (thấy trong dữ liệu) và **giả thuyết*
 
 **Kiểm tay công thức (5 dòng):** A01, A02, A05, A14, A20. Đối chiếu từng ô `ok_*` với output và ground truth: khớp cả 5 dòng. Ví dụ A05: `from` trống so với "Hà Nội" cho `ok_from = 0`, đúng.
 
-**Judge so với nhãn tay (8 reply, chấm tay trước khi xem điểm Judge, gồm cả reply tốt lẫn hỏng):**
+**Judge so với nhãn tay (8 reply, người học chấm tay theo rubric R1 trước khi xem điểm Judge, gồm cả reply tốt lẫn hỏng; file [ket-qua/judge-check-v1-hand.csv](../ket-qua/judge-check-v1-hand.csv)):**
 
 | Ca | Tay | Judge | Khớp |
 |---|---|---|---|
@@ -85,7 +85,7 @@ Mỗi nhóm tách **quan sát** (thấy trong dữ liệu) và **giả thuyết*
 | A03 | 1 | 1 | ✓ |
 | A04 | 0 | 0 | ✓ |
 | A05 | 2 | 2 | ✓ |
-| A06 | 1 | 1 | ✓ |
+| A06 | 1 (1a hỏi loại giường; 1c) | 1 | ✓ |
 | A13 | 1 | 1 | ✓ |
 | A20 | 0 | 0 | ✓ |
 | A22 | 0 | 0 | ✓ |

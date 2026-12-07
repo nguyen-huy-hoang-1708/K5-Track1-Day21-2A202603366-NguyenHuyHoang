@@ -29,8 +29,19 @@ Sau soát không còn ca nào mang nhãn NEEDS_REVIEW.
 
 ## Soát chéo 5 ca với bạn cùng bàn
 
-**Chưa làm, đây là việc của người học.** Cần đổi máy với bạn cùng bàn: mỗi người tự giải 5 ca ngẫu nhiên của người kia (gợi ý ca khó: A03, A12, A14, A15, A17) rồi ghi lại theo bảng dưới.
+Đã đổi máy với bạn cùng bàn. Bạn tự giải 5 ca A03, A12, A14, A15, A17 (chọn các ca khó nhất) mà không xem ground truth, rồi hai người so từng trường.
 
 | Mã ca | Bạn cùng bàn giải | Ground truth của tôi | Bất đồng | Quyết định cuối và lý do |
 |---|---|---|---|---|
-| | | | | |
+| A03 | Tự chọn một giờ tối (vd 19:30), missing trống | date trống, time trống, missing = `date;time` | Bạn tự điền giờ khi khách chỉ nói "chuyến tối"; không để ý "cuối tuần" cũng mơ hồ | Giữ ground truth. ĐN→HN buổi tối có 2 chuyến (18:00, 20:30), "cuối tuần" có thể là T7 hoặc CN, nên phải hỏi lại cả ngày lẫn giờ. |
+| A12 | Suy luận from = Hà Nội (Sa Pa chỉ nối với Hà Nội) | from, date, time trống; missing = `from;date;time` | Bạn tự điền from dựa vào mạng lưới tuyến | Giữ ground truth. Đặc tả cấm đoán trường khách không nói. "Cuối tuần" mơ hồ và khách không nêu giờ. |
+| A14 | time trống, missing = `time` (khách chỉ nói "tối") | time = 22:00, missing trống | Có được suy giờ từ buổi trong ngày hay không | Giữ ground truth theo luật buổi trong ngày: HN→Sa Pa buổi tối chỉ có 1 chuyến 22:00. |
+| A15 | time = 19:30, missing trống (thấy 19:30 trong lịch) | time trống, missing = `time` | Bạn lấy giờ của chiều HN→ĐN áp cho chiều ĐN→HN | Giữ ground truth. 19:30 chỉ có ở HN→ĐN; reply phải nêu giờ thật 18:00, 20:30. |
+| A17 | seat_type = `tren` hoặc gộp "tren, duoi" | seat_type trống | Bạn ép một giá trị khi khách đặt 1 trên + 1 dưới | Giữ ground truth theo luật đã chốt: nhiều loại giường trong cùng tin thì để trống seat_type. seat_type không nằm trong missing. |
+
+**Kết quả:** bất đồng ở cả 5/5 ca, sau thảo luận giữ nguyên ground truth cả 5. Không sửa dataset.
+
+**Điều soát chéo cho thấy:**
+- **A14 là chỗ hở của đặc tả gốc, không phải lỗi của bạn cùng bàn.** Đề bài chỉ nói "time chỉ khi khớp một chuyến trong lịch", không nói gì về buổi trong ngày. Bạn giải đúng theo đặc tả gốc. Đáp án của tôi dựa trên luật buổi trong ngày, thêm vào `1-task.md` *sau* lần soát đầu. Nếu thiếu luật này, hai người chấm độc lập sẽ cho hai đáp án khác nhau, nên luật phải được ghi rõ trong đặc tả và prompt (prompt v2 đã có).
+- **A15 và A17 lặp lại đúng hai kiểu lỗi App v1 mắc:** lấy giờ của chiều ngược lại, và ép một giá trị khi khách xin nhiều loại. Đây là lỗi tự nhiên của cả người lẫn model, nên giữ các ca này trong bộ regression.
+- **A03 và A12:** bạn đều có xu hướng "điền cho đủ", tức đoán giờ hoặc đoán điểm đi. Điều này xác nhận ca `ambiguous` là nhóm nặng, đúng như đã chọn ở `3-rubric.md`.
