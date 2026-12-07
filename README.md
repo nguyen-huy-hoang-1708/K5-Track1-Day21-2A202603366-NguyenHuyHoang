@@ -95,4 +95,4 @@ Bản 90 phút và cách chia giờ chi tiết: [docs/08-submission.md](docs/08-
 
 - Kết quả v1: 7/24 ca đạt (29%), 2 lỗi nghiêm trọng (nhận chuyến không có trong lịch ở A04, A15), `missing` đúng 50%. Trượt quality bar.
 - Kết quả v2: 21/24 ca đạt (88%), 0 lỗi nghiêm trọng, mọi trường ≥ 92%, reply 1,92/2, không ca nào thụt lùi. Thêm lịch chạy và định nghĩa `missing` vào prompt.
-- Quyết định: **Ship** v2, vì qua mọi ngưỡng đã commit trước khi chạy (≥ 85% ca đạt, 0 critical, không thụt lùi ở nhóm nặng). Dư địa mỏng (21/21 ca cần) và còn lỗi ghi địa danh không phục vụ vào `to`; phải chạy dataset v1.1 (27 ca) trước bản sau.
+- Quyết định: **Ship** v2, vì qua mọi ngưỡng đã commit trước khi chạy (≥ 85% ca đạt, 0 critical, không thụt lùi ở nhóm nặng). Dư địa mỏng (21/24, đúng bằng mức tối thiểu) và còn lỗi ghi địa danh không phục vụ vào `to`; phải chạy dataset v1.1 (27 ca) trước bản sau.
